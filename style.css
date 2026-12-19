@@ -1,0 +1,65 @@
+body {
+    font-family: Arial;
+    background: #f4f6f9;
+    margin: 0;
+}
+
+.header {
+    background: #174c72;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.container {
+    width: 90%;
+    margin: 30px auto;
+    background: white;
+    padding: 25px;
+}
+
+.menu {
+    margin-bottom: 25px;
+}
+
+.menu a {
+    background: #174c72;
+    color: white;
+    padding: 12px;
+    text-decoration: none;
+    margin-right: 5px;
+}
+
+.page {
+    display: block;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+.error {
+    color: red;
+}
+
+.result {
+    color: green;
+}
+
+button {
+    background: #174c72;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+}
